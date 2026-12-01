@@ -1,5 +1,201 @@
 [
   {
+    "id": "1433558848018329600",
+    "type": "free_agent",
+    "date": "2026-12-01T18:26:12.904Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Los pollos hermanos",
+        "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+        "ownerId": "1128774237046636544",
+        "rosterId": 9
+      }
+    ],
+    "sides": [],
+    "adds": [],
+    "drops": [
+      {
+        "playerId": "4177",
+        "name": "Mack Hollins",
+        "position": "WR",
+        "team": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        }
+      }
+    ],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
+    "id": "1433558740514148352",
+    "type": "free_agent",
+    "date": "2026-12-01T18:25:47.273Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Los pollos hermanos",
+        "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+        "ownerId": "1128774237046636544",
+        "rosterId": 9
+      }
+    ],
+    "sides": [],
+    "adds": [],
+    "drops": [
+      {
+        "playerId": "96",
+        "name": "Aaron Rodgers",
+        "position": "QB",
+        "team": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        }
+      }
+    ],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
+    "id": "1433520951860953088",
+    "type": "trade",
+    "date": "2026-12-01T15:55:37.757Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Schro's Nest",
+        "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+        "ownerId": "989741725566427136",
+        "rosterId": 1
+      },
+      {
+        "teamName": "Los pollos hermanos",
+        "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+        "ownerId": "1128774237046636544",
+        "rosterId": 9
+      }
+    ],
+    "sides": [
+      {
+        "team": {
+          "teamName": "Schro's Nest",
+          "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+          "ownerId": "989741725566427136",
+          "rosterId": 1
+        },
+        "players": [],
+        "picks": [
+          {
+            "season": "2029",
+            "round": 1,
+            "originalRosterId": 9,
+            "result": null,
+            "originalTeam": "Los pollos hermanos"
+          }
+        ],
+        "faab": []
+      },
+      {
+        "team": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        },
+        "players": [
+          {
+            "playerId": "10229",
+            "name": "Rashee Rice",
+            "position": "WR"
+          },
+          {
+            "playerId": "12524",
+            "name": "Shedeur Sanders",
+            "position": "QB"
+          }
+        ],
+        "picks": [],
+        "faab": []
+      }
+    ],
+    "adds": [
+      {
+        "playerId": "10229",
+        "name": "Rashee Rice",
+        "position": "WR",
+        "team": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        }
+      },
+      {
+        "playerId": "12524",
+        "name": "Shedeur Sanders",
+        "position": "QB",
+        "team": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        }
+      }
+    ],
+    "drops": [
+      {
+        "playerId": "10229",
+        "name": "Rashee Rice",
+        "position": "WR",
+        "team": {
+          "teamName": "Schro's Nest",
+          "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+          "ownerId": "989741725566427136",
+          "rosterId": 1
+        }
+      },
+      {
+        "playerId": "12524",
+        "name": "Shedeur Sanders",
+        "position": "QB",
+        "team": {
+          "teamName": "Schro's Nest",
+          "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+          "ownerId": "989741725566427136",
+          "rosterId": 1
+        }
+      }
+    ],
+    "draftPicksTraded": [
+      {
+        "season": "2029",
+        "round": 1,
+        "originalRosterId": 9,
+        "from": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        },
+        "to": {
+          "teamName": "Schro's Nest",
+          "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+          "ownerId": "989741725566427136",
+          "rosterId": 1
+        }
+      }
+    ],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
     "id": "1432884576652386304",
     "type": "free_agent",
     "date": "2026-11-29T21:46:54.084Z",

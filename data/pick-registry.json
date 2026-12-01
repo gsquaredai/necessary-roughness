@@ -30370,12 +30370,71 @@
     },
     "resolved": false,
     "currentHolderTeam": {
-      "teamName": "Los pollos hermanos",
-      "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
-      "ownerId": "1128774237046636544",
-      "rosterId": 9
+      "teamName": "Schro's Nest",
+      "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+      "ownerId": "989741725566427136",
+      "rosterId": 1
     },
-    "tradeHistory": []
+    "tradeHistory": [
+      {
+        "date": "2026-12-01T15:55:37.757Z",
+        "from": {
+          "teamName": "Los pollos hermanos",
+          "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+          "ownerId": "1128774237046636544",
+          "rosterId": 9
+        },
+        "to": {
+          "teamName": "Schro's Nest",
+          "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+          "ownerId": "989741725566427136",
+          "rosterId": 1
+        },
+        "sides": [
+          {
+            "team": {
+              "teamName": "Schro's Nest",
+              "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+              "ownerId": "989741725566427136",
+              "rosterId": 1
+            },
+            "players": [],
+            "picks": [
+              {
+                "season": "2029",
+                "round": 1,
+                "originalRosterId": 9,
+                "result": null,
+                "originalTeam": "Los pollos hermanos"
+              }
+            ],
+            "faab": []
+          },
+          {
+            "team": {
+              "teamName": "Los pollos hermanos",
+              "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+              "ownerId": "1128774237046636544",
+              "rosterId": 9
+            },
+            "players": [
+              {
+                "playerId": "10229",
+                "name": "Rashee Rice",
+                "position": "WR"
+              },
+              {
+                "playerId": "12524",
+                "name": "Shedeur Sanders",
+                "position": "QB"
+              }
+            ],
+            "picks": [],
+            "faab": []
+          }
+        ]
+      }
+    ]
   },
   "2029-1-10": {
     "season": "2029",
