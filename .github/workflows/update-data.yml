@@ -2,10 +2,13 @@ name: Update League Data
 
 on:
   schedule:
-    # Every 6 hours, year-round. Sleeper data is static in the offseason
-    # so these runs are a no-op commit-wise (the job skips committing if
-    # nothing changed).
-    - cron: "0 */6 * * *"
+    # Every 30 minutes, year-round. GitHub delays and silently drops
+    # scheduled runs under load (especially at :00, when everyone's crons
+    # fire), so a 6-hour schedule was landing ~twice a day. Asking often, at
+    # off-peak minutes, keeps the data fresh even when some runs get skipped.
+    # Sleeper data is static in the offseason so these runs are a no-op
+    # commit-wise (the job skips committing if nothing changed).
+    - cron: "17,47 * * * *"
   workflow_dispatch: {}
 
 permissions:
