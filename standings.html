@@ -48,7 +48,8 @@
       <p class="muted" id="draft-projection-note" hidden style="margin-bottom: 12px;">
         This season's real draft order isn't set yet — this is a live projection assuming no more upsets: every
         team's current seed holds through the playoffs, ties for record are broken by PF, and the 4 teams
-        currently projected to miss the playoffs are ordered by Max PF, same as the real rule.
+        currently projected to miss the playoffs (picks 1–4) and the 4 projected quarterfinal losers (picks 5–8) are each
+        ordered by Max PF, lowest first, same as the real rule.
       </p>
 
       <section>
@@ -204,7 +205,9 @@
     // season ends). Assumes every team's current seed holds all the way
     // through the playoffs — no upsets — same as the real rule otherwise:
     // the 4 teams currently projected to miss the playoffs are ordered by
-    // Max PF (lowest = pick 1), and ties for record are broken by PF
+    // Max PF (lowest = pick 1), the 4 projected quarterfinal losers
+    // (seeds 5-8) take picks 5-8 also ordered by Max PF (lowest = pick 5),
+    // and ties for record are broken by PF
     // (already how standingsSorted ranks everyone).
     function computeProjectedDraftOrder(season) {
       const ranked = standingsSorted(season);
@@ -214,7 +217,11 @@
       const projected = new Map();
 
       ranked.slice(0, finalFourCount).forEach((t, i) => projected.set(t.rosterId, numTeams - i));
-      ranked.slice(finalFourCount, playoffTeams).forEach((t, i) => projected.set(t.rosterId, playoffTeams - i));
+      // Seeds 5-8 (the quarterfinal losers) keep their slots 5-8 as a
+      // group, but within it they're ordered by Max PF (lowest = 1.05).
+      [...ranked.slice(finalFourCount, playoffTeams)]
+        .sort((a, b) => a.maxPF - b.maxPF)
+        .forEach((t, i) => projected.set(t.rosterId, numTeams - playoffTeams + 1 + i));
 
       const bottom = ranked.slice(playoffTeams, numTeams);
       [...bottom].sort((a, b) => a.maxPF - b.maxPF).forEach((t, i) => projected.set(t.rosterId, i + 1));
