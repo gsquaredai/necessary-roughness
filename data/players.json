@@ -36241,7 +36241,7 @@
     "seasons": {
       "2026": {
         "totalPoints": 4,
-        "gamesPlayed": 3,
+        "gamesPlayed": 4,
         "positionRank": 3,
         "overallRank": 316,
         "games": [
@@ -36314,7 +36314,7 @@
           {
             "week": 12,
             "points": 0,
-            "played": false,
+            "played": true,
             "stats": {}
           },
           {
@@ -36361,7 +36361,7 @@
     "playerId": "5870",
     "name": "Daniel Jones",
     "position": "QB",
-    "nflTeam": null,
+    "nflTeam": "ATL",
     "birthDate": "1997-05-27",
     "currentTeam": {
       "teamName": "Spotted Cow",
@@ -69886,7 +69886,7 @@
     "playerId": "8129",
     "name": "Dameon Pierce",
     "position": "RB",
-    "nflTeam": null,
+    "nflTeam": "CHI",
     "birthDate": "2000-02-19",
     "currentTeam": null,
     "seasons": {
@@ -104863,7 +104863,7 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 43,
+        "totalPoints": 42.5,
         "gamesPlayed": 6,
         "positionRank": 5,
         "overallRank": 223,
@@ -104930,7 +104930,7 @@
           },
           {
             "week": 11,
-            "points": 5.5,
+            "points": 5,
             "played": true,
             "stats": {}
           },
@@ -105959,7 +105959,7 @@
     "playerId": "11439",
     "name": "Jaleel McLaughlin",
     "position": "RB",
-    "nflTeam": null,
+    "nflTeam": "LAC",
     "birthDate": "2000-09-13",
     "currentTeam": null,
     "seasons": {
@@ -131008,7 +131008,7 @@
               "rush_att": 14,
               "rush_yd": 34,
               "rec": 3,
-              "rec_tgt": 7,
+              "rec_tgt": 6,
               "rec_yd": 14,
               "fum_lost": 1
             }
@@ -148531,7 +148531,7 @@
             "played": true,
             "stats": {
               "rec": 2,
-              "rec_tgt": 5,
+              "rec_tgt": 6,
               "rec_yd": 25
             }
           },
