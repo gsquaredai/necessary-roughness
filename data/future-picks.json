@@ -139,6 +139,17 @@
     {
       "season": "2027",
       "round": 1,
+      "originalRosterId": 6,
+      "originalTeam": {
+        "teamName": "Smitty Committee",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
+        "ownerId": "854223684238454784",
+        "rosterId": 6
+      }
+    },
+    {
+      "season": "2027",
+      "round": 1,
       "originalRosterId": 8,
       "originalTeam": {
         "teamName": "the left one’s bigger",
@@ -178,19 +189,19 @@
     {
       "season": "2028",
       "round": 1,
-      "originalRosterId": 1,
-      "originalTeam": {
-        "teamName": "Schro's Nest",
-        "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
-        "ownerId": "989741725566427136",
-        "rosterId": 1
-      }
+      "originalRosterId": 3,
+      "originalTeam": null
     },
     {
       "season": "2028",
       "round": 1,
-      "originalRosterId": 3,
-      "originalTeam": null
+      "originalRosterId": 9,
+      "originalTeam": {
+        "teamName": "Los pollos hermanos",
+        "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
+        "ownerId": "1128774237046636544",
+        "rosterId": 9
+      }
     },
     {
       "season": "2028",
@@ -300,17 +311,6 @@
     {
       "season": "2027",
       "round": 3,
-      "originalRosterId": 3,
-      "originalTeam": {
-        "teamName": "Strib Club Closed",
-        "avatar": "https://sleepercdn.com/uploads/88955fd6b8c172b8a34ffb1fb0eed68b.jpg",
-        "ownerId": "326066174007713792",
-        "rosterId": 3
-      }
-    },
-    {
-      "season": "2027",
-      "round": 3,
       "originalRosterId": 4,
       "originalTeam": null
     },
@@ -415,14 +415,14 @@
   ],
   "5": [
     {
-      "season": "2027",
+      "season": "2028",
       "round": 1,
-      "originalRosterId": 6,
+      "originalRosterId": 1,
       "originalTeam": {
-        "teamName": "Smitty Committee",
-        "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
-        "ownerId": "854223684238454784",
-        "rosterId": 6
+        "teamName": "Schro's Nest",
+        "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+        "ownerId": "989741725566427136",
+        "rosterId": 1
       }
     },
     {
@@ -430,17 +430,6 @@
       "round": 1,
       "originalRosterId": 5,
       "originalTeam": null
-    },
-    {
-      "season": "2028",
-      "round": 1,
-      "originalRosterId": 9,
-      "originalTeam": {
-        "teamName": "Los pollos hermanos",
-        "avatar": "https://sleepercdn.com/uploads/331e2992b70e504b06e03aee2a6eeebb.jpg",
-        "ownerId": "1128774237046636544",
-        "rosterId": 9
-      }
     },
     {
       "season": "2028",
@@ -510,6 +499,17 @@
         "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6",
         "ownerId": "1128523568641466368",
         "rosterId": 7
+      }
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "originalRosterId": 3,
+      "originalTeam": {
+        "teamName": "Strib Club Closed",
+        "avatar": "https://sleepercdn.com/uploads/88955fd6b8c172b8a34ffb1fb0eed68b.jpg",
+        "ownerId": "326066174007713792",
+        "rosterId": 3
       }
     },
     {
