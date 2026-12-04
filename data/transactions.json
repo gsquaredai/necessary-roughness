@@ -1,5 +1,125 @@
 [
   {
+    "id": "1434640795503181824",
+    "type": "free_agent",
+    "date": "2026-12-04T18:05:29.286Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Exciting Whites",
+        "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
+        "ownerId": "1128912559073067008",
+        "rosterId": 11
+      }
+    ],
+    "sides": [],
+    "adds": [
+      {
+        "playerId": "8343",
+        "name": "Boye Mafe",
+        "position": "DL",
+        "team": {
+          "teamName": "Exciting Whites",
+          "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
+          "ownerId": "1128912559073067008",
+          "rosterId": 11
+        }
+      }
+    ],
+    "drops": [
+      {
+        "playerId": "12773",
+        "name": "DJ Uiagalelei",
+        "position": "QB",
+        "team": {
+          "teamName": "Exciting Whites",
+          "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
+          "ownerId": "1128912559073067008",
+          "rosterId": 11
+        }
+      }
+    ],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
+    "id": "1434620695165276160",
+    "type": "free_agent",
+    "date": "2026-12-04T16:45:36.993Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "بسم الله، السلام عليكم",
+        "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+        "ownerId": "1004418514142253056",
+        "rosterId": 10
+      }
+    ],
+    "sides": [],
+    "adds": [
+      {
+        "playerId": "11562",
+        "name": "Spencer Rattler",
+        "position": "QB",
+        "team": {
+          "teamName": "بسم الله، السلام عليكم",
+          "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+          "ownerId": "1004418514142253056",
+          "rosterId": 10
+        }
+      }
+    ],
+    "drops": [
+      {
+        "playerId": "13376",
+        "name": "Caleb Downs",
+        "position": "DB",
+        "team": {
+          "teamName": "بسم الله، السلام عليكم",
+          "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+          "ownerId": "1004418514142253056",
+          "rosterId": 10
+        }
+      }
+    ],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
+    "id": "1434608487953879040",
+    "type": "free_agent",
+    "date": "2026-12-04T15:57:06.566Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "بسم الله، السلام عليكم",
+        "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+        "ownerId": "1004418514142253056",
+        "rosterId": 10
+      }
+    ],
+    "sides": [],
+    "adds": [
+      {
+        "playerId": "13670",
+        "name": "Harrison Wallace III",
+        "position": "WR",
+        "team": {
+          "teamName": "بسم الله، السلام عليكم",
+          "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+          "ownerId": "1004418514142253056",
+          "rosterId": 10
+        }
+      }
+    ],
+    "drops": [],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
     "id": "1434429889846460416",
     "type": "free_agent",
     "date": "2026-12-04T04:07:25.460Z",
