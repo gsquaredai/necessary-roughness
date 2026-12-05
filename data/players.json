@@ -312,8 +312,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 3,
-        "positionRank": 49,
-        "overallRank": 342,
+        "positionRank": 50,
+        "overallRank": 343,
         "games": [
           {
             "week": 1,
@@ -16694,7 +16694,12 @@
     "position": "WR",
     "nflTeam": "SEA",
     "birthDate": "1993-06-15",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Schro's Nest",
+      "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+      "ownerId": "989741725566427136",
+      "rosterId": 1
+    },
     "seasons": {
       "2024": {
         "totalPoints": 141.5,
@@ -17135,6 +17140,42 @@
           },
           {
             "week": 11,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 13,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 18,
             "points": 0,
             "played": false,
             "stats": {}
@@ -19459,7 +19500,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 92,
-        "overallRank": 343,
+        "overallRank": 344,
         "games": [
           {
             "week": 1,
@@ -27085,7 +27126,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 122,
-        "overallRank": 344,
+        "overallRank": 345,
         "games": [
           {
             "week": 1,
@@ -41590,7 +41631,12 @@
     "position": "RB",
     "nflTeam": "NYG",
     "birthDate": "1997-09-03",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Schro's Nest",
+      "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+      "ownerId": "989741725566427136",
+      "rosterId": 1
+    },
     "seasons": {
       "2024": {
         "totalPoints": 83.89999999999999,
@@ -42002,6 +42048,42 @@
               "rush_att": 1,
               "rush_yd": 3
             }
+          },
+          {
+            "week": 13,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 18,
+            "points": 0,
+            "played": false,
+            "stats": {}
           }
         ]
       }
@@ -43353,7 +43435,7 @@
       "2026": {
         "totalPoints": -0.64,
         "gamesPlayed": 1,
-        "positionRank": 55,
+        "positionRank": 56,
         "overallRank": 365,
         "games": [
           {
@@ -56404,7 +56486,12 @@
     "position": "QB",
     "nflTeam": "SF",
     "birthDate": "1998-09-05",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Schro's Nest",
+      "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
+      "ownerId": "989741725566427136",
+      "rosterId": 1
+    },
     "seasons": {
       "2024": {
         "totalPoints": 67.1,
@@ -56670,6 +56757,50 @@
               "rush_att": 3,
               "rush_yd": -3
             }
+          }
+        ]
+      },
+      "2026": {
+        "totalPoints": 0,
+        "gamesPlayed": 0,
+        "positionRank": 49,
+        "overallRank": 342,
+        "games": [
+          {
+            "week": 13,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 18,
+            "points": 0,
+            "played": false,
+            "stats": {}
           }
         ]
       }
@@ -62249,7 +62380,7 @@
       "2026": {
         "totalPoints": -2.3000000000000003,
         "gamesPlayed": 4,
-        "positionRank": 56,
+        "positionRank": 57,
         "overallRank": 366,
         "games": [
           {
@@ -84480,7 +84611,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 47,
-        "overallRank": 347,
+        "overallRank": 348,
         "games": [
           {
             "week": 1,
@@ -84551,7 +84682,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 94,
-        "overallRank": 346,
+        "overallRank": 347,
         "games": [
           {
             "week": 1,
@@ -126597,7 +126728,7 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 53,
+        "positionRank": 54,
         "overallRank": 363,
         "games": [
           {
@@ -129620,8 +129751,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 51,
-        "overallRank": 349,
+        "positionRank": 52,
+        "overallRank": 350,
         "games": [
           {
             "week": 1,
@@ -129869,7 +130000,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 96,
-        "overallRank": 352,
+        "overallRank": 353,
         "games": [
           {
             "week": 1,
@@ -130662,7 +130793,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 95,
-        "overallRank": 351,
+        "overallRank": 352,
         "games": [
           {
             "week": 4,
@@ -131638,7 +131769,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 123,
-        "overallRank": 350,
+        "overallRank": 351,
         "games": [
           {
             "week": 1,
@@ -138018,8 +138149,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 50,
-        "overallRank": 348,
+        "positionRank": 51,
+        "overallRank": 349,
         "games": [
           {
             "week": 1,
@@ -144576,7 +144707,7 @@
         "totalPoints": 0,
         "gamesPlayed": 3,
         "positionRank": 93,
-        "overallRank": 345,
+        "overallRank": 346,
         "games": [
           {
             "week": 3,
@@ -147515,7 +147646,7 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 54,
+        "positionRank": 55,
         "overallRank": 364,
         "games": [
           {
@@ -148237,65 +148368,6 @@
       }
     }
   },
-  "13282": {
-    "playerId": "13282",
-    "name": "Jack Endries",
-    "position": "TE",
-    "nflTeam": "CIN",
-    "birthDate": "2004-03-26",
-    "currentTeam": {
-      "teamName": "Schro's Nest",
-      "avatar": "https://sleepercdn.com/uploads/5f7f8af74eb988c08127df81799077cf",
-      "ownerId": "989741725566427136",
-      "rosterId": 1
-    },
-    "seasons": {
-      "2026": {
-        "totalPoints": 0,
-        "gamesPlayed": 0,
-        "positionRank": 48,
-        "overallRank": 353,
-        "games": [
-          {
-            "week": 13,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 14,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 15,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 17,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 18,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          }
-        ]
-      }
-    }
-  },
   "13285": {
     "playerId": "13285",
     "name": "Malachi Fields",
@@ -148969,7 +149041,7 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 52,
+        "positionRank": 53,
         "overallRank": 359,
         "games": [
           {
@@ -150864,7 +150936,7 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 50,
+        "positionRank": 49,
         "overallRank": 358,
         "games": [
           {
@@ -153076,7 +153148,7 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 1,
-        "positionRank": 49,
+        "positionRank": 48,
         "overallRank": 354,
         "games": [
           {
