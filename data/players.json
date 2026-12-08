@@ -122875,12 +122875,7 @@
     "position": "WR",
     "nflTeam": "PIT",
     "birthDate": "2001-06-19",
-    "currentTeam": {
-      "teamName": "Exciting Whites",
-      "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
-      "ownerId": "1128912559073067008",
-      "rosterId": 11
-    },
+    "currentTeam": null,
     "seasons": {
       "2024": {
         "totalPoints": 0,
@@ -123225,36 +123220,6 @@
               "rec_tgt": 1,
               "rec_yd": 31
             }
-          },
-          {
-            "week": 14,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 15,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 17,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 18,
-            "points": 0,
-            "played": false,
-            "stats": {}
           }
         ]
       }
