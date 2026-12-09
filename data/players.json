@@ -14518,7 +14518,7 @@
     "playerId": "4018",
     "name": "Joe Mixon",
     "position": "RB",
-    "nflTeam": null,
+    "nflTeam": "SEA",
     "birthDate": "1996-07-24",
     "currentTeam": null,
     "seasons": {
@@ -42964,6 +42964,59 @@
       }
     }
   },
+  "6214": {
+    "playerId": "6214",
+    "name": "Quincy Williams",
+    "position": "LB",
+    "nflTeam": "CLE",
+    "birthDate": "1996-08-28",
+    "currentTeam": {
+      "teamName": "Smitty Committee",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
+      "ownerId": "854223684238454784",
+      "rosterId": 6
+    },
+    "seasons": {
+      "2026": {
+        "totalPoints": 0,
+        "gamesPlayed": 0,
+        "positionRank": 21,
+        "overallRank": 359,
+        "games": [
+          {
+            "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 18,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          }
+        ]
+      }
+    }
+  },
   "6271": {
     "playerId": "6271",
     "name": "Olamide Zaccheaus",
@@ -54873,7 +54926,7 @@
     "playerId": "7496",
     "name": "Nick Westbrook-Ikhine",
     "position": "WR",
-    "nflTeam": "IND",
+    "nflTeam": null,
     "birthDate": "1997-03-21",
     "currentTeam": null,
     "seasons": {
@@ -106000,7 +106053,12 @@
     "position": "RB",
     "nflTeam": "SEA",
     "birthDate": "1999-05-08",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "بسم الله، السلام عليكم",
+      "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+      "ownerId": "1004418514142253056",
+      "rosterId": 10
+    },
     "seasons": {
       "2024": {
         "totalPoints": 46.49999999999999,
@@ -106366,6 +106424,36 @@
             "week": 8,
             "points": 0,
             "played": true,
+            "stats": {}
+          },
+          {
+            "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 18,
+            "points": 0,
+            "played": false,
             "stats": {}
           }
         ]
@@ -151577,67 +151665,6 @@
               "rec": 2,
               "rec_tgt": 5,
               "rec_yd": 14
-            }
-          },
-          {
-            "week": 14,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 15,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 17,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 18,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          }
-        ]
-      }
-    }
-  },
-  "13322": {
-    "playerId": "13322",
-    "name": "Sam Roush",
-    "position": "TE",
-    "nflTeam": "CHI",
-    "birthDate": "2003-09-06",
-    "currentTeam": {
-      "teamName": "Smitty Committee",
-      "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
-      "ownerId": "854223684238454784",
-      "rosterId": 6
-    },
-    "seasons": {
-      "2026": {
-        "totalPoints": 0,
-        "gamesPlayed": 1,
-        "positionRank": 49,
-        "overallRank": 359,
-        "games": [
-          {
-            "week": 13,
-            "points": 0,
-            "played": true,
-            "stats": {
-              "rec_tgt": 2
             }
           },
           {
