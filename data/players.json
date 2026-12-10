@@ -19556,7 +19556,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 92,
-        "overallRank": 345,
+        "overallRank": 346,
         "games": [
           {
             "week": 1,
@@ -27270,7 +27270,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 123,
-        "overallRank": 346,
+        "overallRank": 347,
         "games": [
           {
             "week": 1,
@@ -42981,7 +42981,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 21,
-        "overallRank": 359,
+        "overallRank": 360,
         "games": [
           {
             "week": 14,
@@ -43600,8 +43600,8 @@
       "2026": {
         "totalPoints": -0.64,
         "gamesPlayed": 1,
-        "positionRank": 55,
-        "overallRank": 363,
+        "positionRank": 56,
+        "overallRank": 364,
         "games": [
           {
             "week": 1,
@@ -54926,7 +54926,7 @@
     "playerId": "7496",
     "name": "Nick Westbrook-Ikhine",
     "position": "WR",
-    "nflTeam": null,
+    "nflTeam": "IND",
     "birthDate": "1997-03-21",
     "currentTeam": null,
     "seasons": {
@@ -56035,7 +56035,7 @@
         "totalPoints": 116.1,
         "gamesPlayed": 7,
         "positionRank": 23,
-        "overallRank": 93,
+        "overallRank": 92,
         "games": [
           {
             "week": 1,
@@ -56998,8 +56998,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 50,
-        "overallRank": 344,
+        "positionRank": 51,
+        "overallRank": 345,
         "games": [
           {
             "week": 13,
@@ -62643,8 +62643,8 @@
       "2026": {
         "totalPoints": -2.3000000000000003,
         "gamesPlayed": 4,
-        "positionRank": 56,
-        "overallRank": 364,
+        "positionRank": 57,
+        "overallRank": 365,
         "games": [
           {
             "week": 1,
@@ -83491,7 +83491,7 @@
         "totalPoints": 117,
         "gamesPlayed": 12,
         "positionRank": 1,
-        "overallRank": 90,
+        "overallRank": 89,
         "games": [
           {
             "week": 1,
@@ -84983,7 +84983,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 47,
-        "overallRank": 349,
+        "overallRank": 350,
         "games": [
           {
             "week": 1,
@@ -85054,7 +85054,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 94,
-        "overallRank": 348,
+        "overallRank": 349,
         "games": [
           {
             "week": 1,
@@ -105064,10 +105064,10 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 117,
+        "totalPoints": 116,
         "gamesPlayed": 12,
         "positionRank": 2,
-        "overallRank": 89,
+        "overallRank": 93,
         "games": [
           {
             "week": 1,
@@ -105143,7 +105143,7 @@
           },
           {
             "week": 13,
-            "points": 21.5,
+            "points": 20.5,
             "played": true,
             "stats": {}
           },
@@ -108170,7 +108170,12 @@
     "position": "QB",
     "nflTeam": "NO",
     "birthDate": "2000-09-28",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Spotted Cow",
+      "avatar": "https://sleepercdn.com/uploads/187cedb68679c12a108f935e6a381f3d.jpg",
+      "ownerId": "1373899826093096960",
+      "rosterId": 12
+    },
     "seasons": {
       "2024": {
         "totalPoints": 39.26,
@@ -108455,6 +108460,44 @@
           },
           {
             "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          }
+        ]
+      },
+      "2026": {
+        "totalPoints": 0,
+        "gamesPlayed": 0,
+        "positionRank": 50,
+        "overallRank": 344,
+        "games": [
+          {
+            "week": 14,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 18,
             "points": 0,
             "played": false,
             "stats": {}
@@ -130337,8 +130380,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 52,
-        "overallRank": 351,
+        "positionRank": 53,
+        "overallRank": 352,
         "games": [
           {
             "week": 1,
@@ -130586,7 +130629,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 96,
-        "overallRank": 354,
+        "overallRank": 355,
         "games": [
           {
             "week": 1,
@@ -131385,7 +131428,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 95,
-        "overallRank": 353,
+        "overallRank": 354,
         "games": [
           {
             "week": 4,
@@ -132367,7 +132410,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 124,
-        "overallRank": 352,
+        "overallRank": 353,
         "games": [
           {
             "week": 1,
@@ -134903,7 +134946,7 @@
         "totalPoints": 116.7,
         "gamesPlayed": 12,
         "positionRank": 24,
-        "overallRank": 91,
+        "overallRank": 90,
         "games": [
           {
             "week": 1,
@@ -138800,8 +138843,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 51,
-        "overallRank": 350,
+        "positionRank": 52,
+        "overallRank": 351,
         "games": [
           {
             "week": 1,
@@ -145414,7 +145457,7 @@
         "totalPoints": 0,
         "gamesPlayed": 3,
         "positionRank": 93,
-        "overallRank": 347,
+        "overallRank": 348,
         "games": [
           {
             "week": 3,
@@ -148376,8 +148419,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 54,
-        "overallRank": 362,
+        "positionRank": 55,
+        "overallRank": 363,
         "games": [
           {
             "week": 1,
@@ -149787,8 +149830,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 53,
-        "overallRank": 360,
+        "positionRank": 54,
+        "overallRank": 361,
         "games": [
           {
             "week": 1,
@@ -152183,7 +152226,7 @@
         "totalPoints": 116.30000000000001,
         "gamesPlayed": 8,
         "positionRank": 25,
-        "overallRank": 92,
+        "overallRank": 91,
         "games": [
           {
             "week": 1,
@@ -152827,7 +152870,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 126,
-        "overallRank": 358,
+        "overallRank": 359,
         "games": [
           {
             "week": 1,
@@ -153759,7 +153802,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 48,
-        "overallRank": 355,
+        "overallRank": 356,
         "games": [
           {
             "week": 1,
@@ -153890,7 +153933,7 @@
         "totalPoints": 0,
         "gamesPlayed": 4,
         "positionRank": 127,
-        "overallRank": 361,
+        "overallRank": 362,
         "games": [
           {
             "week": 1,
@@ -154539,7 +154582,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 125,
-        "overallRank": 357,
+        "overallRank": 358,
         "games": [
           {
             "week": 1,
@@ -154848,7 +154891,7 @@
         "totalPoints": 0,
         "gamesPlayed": 2,
         "positionRank": 97,
-        "overallRank": 356,
+        "overallRank": 357,
         "games": [
           {
             "week": 1,

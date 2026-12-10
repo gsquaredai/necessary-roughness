@@ -1,5 +1,37 @@
 [
   {
+    "id": "1436508103599210496",
+    "type": "free_agent",
+    "date": "2026-12-09T21:45:30.230Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Spotted Cow",
+        "avatar": "https://sleepercdn.com/uploads/187cedb68679c12a108f935e6a381f3d.jpg",
+        "ownerId": "1373899826093096960",
+        "rosterId": 12
+      }
+    ],
+    "sides": [],
+    "adds": [
+      {
+        "playerId": "11562",
+        "name": "Spencer Rattler",
+        "position": "QB",
+        "team": {
+          "teamName": "Spotted Cow",
+          "avatar": "https://sleepercdn.com/uploads/187cedb68679c12a108f935e6a381f3d.jpg",
+          "ownerId": "1373899826093096960",
+          "rosterId": 12
+        }
+      }
+    ],
+    "drops": [],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
     "id": "1436436625788792832",
     "type": "free_agent",
     "date": "2026-12-09T17:01:28.591Z",
