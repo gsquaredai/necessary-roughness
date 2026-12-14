@@ -1,5 +1,37 @@
 [
   {
+    "id": "1438042308384677888",
+    "type": "free_agent",
+    "date": "2026-12-14T03:21:53.155Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Strib Club Closed",
+        "avatar": "https://sleepercdn.com/uploads/88955fd6b8c172b8a34ffb1fb0eed68b.jpg",
+        "ownerId": "326066174007713792",
+        "rosterId": 3
+      }
+    ],
+    "sides": [],
+    "adds": [],
+    "drops": [
+      {
+        "playerId": "6806",
+        "name": "J.K. Dobbins",
+        "position": "RB",
+        "team": {
+          "teamName": "Strib Club Closed",
+          "avatar": "https://sleepercdn.com/uploads/88955fd6b8c172b8a34ffb1fb0eed68b.jpg",
+          "ownerId": "326066174007713792",
+          "rosterId": 3
+        }
+      }
+    ],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
     "id": "1436508103599210496",
     "type": "free_agent",
     "date": "2026-12-09T21:45:30.230Z",
