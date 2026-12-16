@@ -26192,7 +26192,12 @@
     "position": "QB",
     "nflTeam": "PIT",
     "birthDate": "1995-07-17",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Exciting Whites",
+      "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
+      "ownerId": "1128912559073067008",
+      "rosterId": 11
+    },
     "seasons": {
       "2024": {
         "totalPoints": 63.44,
@@ -26352,6 +26357,12 @@
               "rush_att": 5,
               "rush_yd": 2
             }
+          },
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
           }
         ]
       }
@@ -42547,7 +42558,7 @@
         "totalPoints": -0.64,
         "gamesPlayed": 1,
         "positionRank": 56,
-        "overallRank": 363,
+        "overallRank": 364,
         "games": [
           {
             "week": 1,
@@ -61134,7 +61145,7 @@
         "totalPoints": -2.3000000000000003,
         "gamesPlayed": 4,
         "positionRank": 57,
-        "overallRank": 364,
+        "overallRank": 365,
         "games": [
           {
             "week": 1,
@@ -143348,6 +143359,35 @@
       }
     }
   },
+  "12787": {
+    "playerId": "12787",
+    "name": "Josh Williams",
+    "position": "RB",
+    "nflTeam": "TB",
+    "birthDate": "2001-06-09",
+    "currentTeam": {
+      "teamName": "Smitty Committee",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
+      "ownerId": "854223684238454784",
+      "rosterId": 6
+    },
+    "seasons": {
+      "2026": {
+        "totalPoints": 0,
+        "gamesPlayed": 0,
+        "positionRank": 98,
+        "overallRank": 360,
+        "games": [
+          {
+            "week": 15,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          }
+        ]
+      }
+    }
+  },
   "13150": {
     "playerId": "13150",
     "name": "Darius Cooper",
@@ -144239,7 +144279,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 55,
-        "overallRank": 362,
+        "overallRank": 363,
         "games": [
           {
             "week": 1,
@@ -145512,7 +145552,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 54,
-        "overallRank": 360,
+        "overallRank": 361,
         "games": [
           {
             "week": 1,
@@ -149191,7 +149231,7 @@
         "totalPoints": 0,
         "gamesPlayed": 4,
         "positionRank": 127,
-        "overallRank": 361,
+        "overallRank": 362,
         "games": [
           {
             "week": 1,
