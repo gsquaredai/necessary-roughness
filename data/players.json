@@ -26567,12 +26567,7 @@
     "position": "QB",
     "nflTeam": "PIT",
     "birthDate": "1995-07-17",
-    "currentTeam": {
-      "teamName": "Exciting Whites",
-      "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
-      "ownerId": "1128912559073067008",
-      "rosterId": 11
-    },
+    "currentTeam": null,
     "seasons": {
       "2024": {
         "totalPoints": 63.44,
@@ -26745,12 +26740,6 @@
               "rush_yd": 19,
               "rush_td": 1
             }
-          },
-          {
-            "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
           }
         ]
       }
@@ -137391,7 +137380,12 @@
     "position": "QB",
     "nflTeam": "PIT",
     "birthDate": "2001-09-24",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Exciting Whites",
+      "avatar": "https://sleepercdn.com/uploads/da594c9aa73dccefcaec0ffb0aa612b1.jpg",
+      "ownerId": "1128912559073067008",
+      "rosterId": 11
+    },
     "seasons": {
       "2025": {
         "totalPoints": 0,
@@ -137547,6 +137541,12 @@
           },
           {
             "week": 7,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
             "points": 0,
             "played": false,
             "stats": {}
