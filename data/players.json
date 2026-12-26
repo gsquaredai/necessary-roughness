@@ -72081,12 +72081,7 @@
     "position": "RB",
     "nflTeam": "WAS",
     "birthDate": "1999-01-12",
-    "currentTeam": {
-      "teamName": "Smitty Committee",
-      "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
-      "ownerId": "854223684238454784",
-      "rosterId": 6
-    },
+    "currentTeam": null,
     "seasons": {
       "2024": {
         "totalPoints": 170.2,
@@ -72659,12 +72654,6 @@
               "rec_tgt": 2,
               "rec_yd": 34
             }
-          },
-          {
-            "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
           }
         ]
       }
@@ -112112,7 +112101,12 @@
     "position": "RB",
     "nflTeam": "NO",
     "birthDate": "2003-09-06",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "Smitty Committee",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/f95356e7e7258fa90ad8e7e78d501d60",
+      "ownerId": "854223684238454784",
+      "rosterId": 6
+    },
     "seasons": {
       "2024": {
         "totalPoints": 36.800000000000004,
@@ -112337,6 +112331,12 @@
           },
           {
             "week": 11,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 16,
             "points": 0,
             "played": false,
             "stats": {}
