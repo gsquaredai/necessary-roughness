@@ -1,5 +1,37 @@
 [
   {
+    "id": "1442407055418740736",
+    "type": "free_agent",
+    "date": "2026-12-26T04:25:49.941Z",
+    "season": "2026",
+    "teams": [
+      {
+        "teamName": "Strib Club Closed",
+        "avatar": "https://sleepercdn.com/uploads/88955fd6b8c172b8a34ffb1fb0eed68b.jpg",
+        "ownerId": "326066174007713792",
+        "rosterId": 3
+      }
+    ],
+    "sides": [],
+    "adds": [
+      {
+        "playerId": "12520",
+        "name": "Xavier Restrepo",
+        "position": "WR",
+        "team": {
+          "teamName": "Strib Club Closed",
+          "avatar": "https://sleepercdn.com/uploads/88955fd6b8c172b8a34ffb1fb0eed68b.jpg",
+          "ownerId": "326066174007713792",
+          "rosterId": 3
+        }
+      }
+    ],
+    "drops": [],
+    "draftPicksTraded": [],
+    "faab": [],
+    "waiverBid": null
+  },
+  {
     "id": "1441453472879759360",
     "type": "free_agent",
     "date": "2026-12-23T13:16:38.147Z",
