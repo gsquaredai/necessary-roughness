@@ -310,10 +310,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 1.4,
+        "totalPoints": 2.08,
         "gamesPlayed": 6,
         "positionRank": 49,
-        "overallRank": 335,
+        "overallRank": 333,
         "games": [
           {
             "week": 1,
@@ -416,9 +416,15 @@
           },
           {
             "week": 16,
-            "points": 0,
+            "points": 0.68,
             "played": true,
-            "stats": {}
+            "stats": {
+              "pass_att": 1,
+              "pass_cmp": 1,
+              "pass_yd": 7,
+              "rush_att": 2,
+              "rush_yd": 4
+            }
           }
         ]
       }
@@ -2429,10 +2435,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 265.32000000000005,
-        "gamesPlayed": 15,
-        "positionRank": 10,
-        "overallRank": 14,
+        "totalPoints": 274.26000000000005,
+        "gamesPlayed": 16,
+        "positionRank": 9,
+        "overallRank": 13,
         "games": [
           {
             "week": 1,
@@ -2635,9 +2641,16 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 8.94,
+            "played": true,
+            "stats": {
+              "pass_att": 14,
+              "pass_cmp": 10,
+              "pass_yd": 71,
+              "rush_att": 1,
+              "rush_yd": 1,
+              "rush_td": 1
+            }
           }
         ]
       }
@@ -4711,7 +4724,7 @@
         "totalPoints": 182.4,
         "gamesPlayed": 14,
         "positionRank": 4,
-        "overallRank": 49,
+        "overallRank": 50,
         "games": [
           {
             "week": 1,
@@ -5232,7 +5245,7 @@
         "totalPoints": 105.39999999999999,
         "gamesPlayed": 14,
         "positionRank": 37,
-        "overallRank": 129,
+        "overallRank": 130,
         "games": [
           {
             "week": 1,
@@ -7548,7 +7561,7 @@
       },
       "2026": {
         "totalPoints": 58.620000000000005,
-        "gamesPlayed": 6,
+        "gamesPlayed": 7,
         "positionRank": 39,
         "overallRank": 222,
         "games": [
@@ -7680,7 +7693,7 @@
           {
             "week": 16,
             "points": 0,
-            "played": false,
+            "played": true,
             "stats": {}
           }
         ]
@@ -8634,10 +8647,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 130.39999999999998,
-        "gamesPlayed": 13,
+        "totalPoints": 131.59999999999997,
+        "gamesPlayed": 14,
         "positionRank": 27,
-        "overallRank": 98,
+        "overallRank": 99,
         "games": [
           {
             "week": 1,
@@ -8788,9 +8801,13 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 1.2,
+            "played": true,
+            "stats": {
+              "rec": 1,
+              "rec_tgt": 1,
+              "rec_yd": 7
+            }
           }
         ]
       }
@@ -8951,7 +8968,7 @@
         "totalPoints": 103.00000000000001,
         "gamesPlayed": 12,
         "positionRank": 20,
-        "overallRank": 132,
+        "overallRank": 134,
         "games": [
           {
             "week": 1,
@@ -11149,8 +11166,8 @@
       "2026": {
         "totalPoints": 129.7,
         "gamesPlayed": 14,
-        "positionRank": 11,
-        "overallRank": 100,
+        "positionRank": 12,
+        "overallRank": 101,
         "games": [
           {
             "week": 1,
@@ -13603,7 +13620,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 119,
-        "overallRank": 340,
+        "overallRank": 341,
         "games": [
           {
             "week": 1,
@@ -14293,7 +14310,7 @@
         "totalPoints": 143,
         "gamesPlayed": 9,
         "positionRank": 25,
-        "overallRank": 83,
+        "overallRank": 85,
         "games": [
           {
             "week": 1,
@@ -15064,7 +15081,7 @@
         "totalPoints": 1.9,
         "gamesPlayed": 1,
         "positionRank": 46,
-        "overallRank": 333,
+        "overallRank": 334,
         "games": [
           {
             "week": 2,
@@ -16995,7 +17012,7 @@
         "totalPoints": 80.4,
         "gamesPlayed": 14,
         "positionRank": 56,
-        "overallRank": 180,
+        "overallRank": 182,
         "games": [
           {
             "week": 1,
@@ -17619,8 +17636,8 @@
       "2026": {
         "totalPoints": 267.09999999999997,
         "gamesPlayed": 14,
-        "positionRank": 9,
-        "overallRank": 13,
+        "positionRank": 10,
+        "overallRank": 14,
         "games": [
           {
             "week": 1,
@@ -19049,7 +19066,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 91,
-        "overallRank": 341,
+        "overallRank": 342,
         "games": [
           {
             "week": 1,
@@ -19459,7 +19476,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 93,
-        "overallRank": 346,
+        "overallRank": 347,
         "games": [
           {
             "week": 1,
@@ -20067,10 +20084,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 101.6,
+        "totalPoints": 111.9,
         "gamesPlayed": 15,
-        "positionRank": 33,
-        "overallRank": 135,
+        "positionRank": 30,
+        "overallRank": 125,
         "games": [
           {
             "week": 1,
@@ -20239,15 +20256,16 @@
           },
           {
             "week": 16,
-            "points": 19.8,
+            "points": 30.1,
             "played": true,
             "stats": {
-              "rush_att": 12,
-              "rush_yd": 108,
+              "rush_att": 20,
+              "rush_yd": 137,
               "rush_td": 1,
-              "rec": 1,
-              "rec_tgt": 2,
-              "rec_yd": 25
+              "rec": 3,
+              "rec_tgt": 4,
+              "rec_yd": 29,
+              "rec_td": 1
             }
           }
         ]
@@ -21052,10 +21070,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 141.5,
-        "gamesPlayed": 14,
-        "positionRank": 22,
-        "overallRank": 86,
+        "totalPoints": 149,
+        "gamesPlayed": 15,
+        "positionRank": 21,
+        "overallRank": 76,
         "games": [
           {
             "week": 1,
@@ -21234,9 +21252,15 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 7.5,
+            "played": true,
+            "stats": {
+              "rush_att": 9,
+              "rush_yd": 59,
+              "rec": 1,
+              "rec_tgt": 1,
+              "rec_yd": 11
+            }
           }
         ]
       }
@@ -23924,8 +23948,8 @@
       "2026": {
         "totalPoints": 104.89999999999999,
         "gamesPlayed": 12,
-        "positionRank": 31,
-        "overallRank": 131,
+        "positionRank": 32,
+        "overallRank": 132,
         "games": [
           {
             "week": 1,
@@ -25132,7 +25156,7 @@
         "totalPoints": 144.36,
         "gamesPlayed": 11,
         "positionRank": 24,
-        "overallRank": 81,
+        "overallRank": 82,
         "games": [
           {
             "week": 1,
@@ -26272,7 +26296,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 122,
-        "overallRank": 345,
+        "overallRank": 346,
         "games": [
           {
             "week": 6,
@@ -27116,7 +27140,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 123,
-        "overallRank": 347,
+        "overallRank": 348,
         "games": [
           {
             "week": 1,
@@ -29238,7 +29262,7 @@
             "played": true,
             "stats": {
               "rec": 1,
-              "rec_tgt": 2,
+              "rec_tgt": 3,
               "rec_yd": 11,
               "rec_td": 1
             }
@@ -29607,7 +29631,7 @@
         "totalPoints": 111.39999999999996,
         "gamesPlayed": 15,
         "positionRank": 17,
-        "overallRank": 125,
+        "overallRank": 126,
         "games": [
           {
             "week": 1,
@@ -30912,7 +30936,7 @@
         "totalPoints": 138,
         "gamesPlayed": 14,
         "positionRank": 8,
-        "overallRank": 92,
+        "overallRank": 93,
         "games": [
           {
             "week": 1,
@@ -32966,10 +32990,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 154.4,
-        "gamesPlayed": 13,
+        "totalPoints": 156,
+        "gamesPlayed": 14,
         "positionRank": 7,
-        "overallRank": 73,
+        "overallRank": 72,
         "games": [
           {
             "week": 1,
@@ -33120,9 +33144,13 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 1.6,
+            "played": true,
+            "stats": {
+              "rec": 1,
+              "rec_tgt": 2,
+              "rec_yd": 6
+            }
           }
         ]
       }
@@ -34351,9 +34379,9 @@
       },
       "2026": {
         "totalPoints": 78.58,
-        "gamesPlayed": 6,
-        "positionRank": 34,
-        "overallRank": 187,
+        "gamesPlayed": 7,
+        "positionRank": 35,
+        "overallRank": 190,
         "games": [
           {
             "week": 1,
@@ -34491,7 +34519,7 @@
           {
             "week": 16,
             "points": 0,
-            "played": false,
+            "played": true,
             "stats": {}
           }
         ]
@@ -39840,7 +39868,7 @@
         "totalPoints": 203.4,
         "gamesPlayed": 14,
         "positionRank": 11,
-        "overallRank": 35,
+        "overallRank": 36,
         "games": [
           {
             "week": 1,
@@ -43687,10 +43715,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 348.56,
+        "totalPoints": 365.92,
         "gamesPlayed": 15,
         "positionRank": 2,
-        "overallRank": 3,
+        "overallRank": 2,
         "games": [
           {
             "week": 1,
@@ -43891,13 +43919,15 @@
           },
           {
             "week": 16,
-            "points": 8.12,
+            "points": 25.48,
             "played": true,
             "stats": {
-              "pass_att": 11,
-              "pass_cmp": 8,
-              "pass_yd": 78,
-              "pass_td": 1
+              "pass_att": 23,
+              "pass_cmp": 17,
+              "pass_yd": 117,
+              "pass_td": 4,
+              "rush_att": 1,
+              "rush_yd": 8
             }
           }
         ]
@@ -45918,10 +45948,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 176.80000000000004,
-        "gamesPlayed": 13,
+        "totalPoints": 180.20000000000005,
+        "gamesPlayed": 14,
         "positionRank": 10,
-        "overallRank": 52,
+        "overallRank": 51,
         "games": [
           {
             "week": 1,
@@ -46077,9 +46107,13 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 3.4,
+            "played": true,
+            "stats": {
+              "rec": 2,
+              "rec_tgt": 4,
+              "rec_yd": 24
+            }
           }
         ]
       }
@@ -47092,10 +47126,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 180.89999999999998,
+        "totalPoints": 187.7,
         "gamesPlayed": 13,
         "positionRank": 9,
-        "overallRank": 50,
+        "overallRank": 48,
         "games": [
           {
             "week": 1,
@@ -47243,9 +47277,14 @@
           },
           {
             "week": 16,
-            "points": 0,
+            "points": 6.8,
             "played": true,
-            "stats": {}
+            "stats": {
+              "rec": 1,
+              "rec_tgt": 2,
+              "rec_yd": 3,
+              "rec_td": 1
+            }
           }
         ]
       }
@@ -47516,7 +47555,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 120,
-        "overallRank": 342,
+        "overallRank": 343,
         "games": [
           {
             "week": 1,
@@ -49188,10 +49227,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 227.2,
+        "totalPoints": 229.6,
         "gamesPlayed": 15,
         "positionRank": 7,
-        "overallRank": 26,
+        "overallRank": 25,
         "games": [
           {
             "week": 1,
@@ -49380,14 +49419,14 @@
           },
           {
             "week": 16,
-            "points": 10.6,
+            "points": 13,
             "played": true,
             "stats": {
-              "rush_att": 7,
-              "rush_yd": 38,
+              "rush_att": 13,
+              "rush_yd": 62,
               "rush_td": 1,
               "rec": 1,
-              "rec_tgt": 1,
+              "rec_tgt": 2,
               "rec_yd": 3
             }
           }
@@ -50707,7 +50746,7 @@
         "totalPoints": 78.89999999999999,
         "gamesPlayed": 13,
         "positionRank": 32,
-        "overallRank": 185,
+        "overallRank": 188,
         "games": [
           {
             "week": 1,
@@ -55581,7 +55620,7 @@
         "totalPoints": 139.9,
         "gamesPlayed": 10,
         "positionRank": 25,
-        "overallRank": 90,
+        "overallRank": 91,
         "games": [
           {
             "week": 1,
@@ -56916,7 +56955,7 @@
         "totalPoints": 0.2,
         "gamesPlayed": 1,
         "positionRank": 90,
-        "overallRank": 339,
+        "overallRank": 340,
         "games": [
           {
             "week": 6,
@@ -59269,10 +59308,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 238.1,
+        "totalPoints": 246.2,
         "gamesPlayed": 15,
         "positionRank": 3,
-        "overallRank": 22,
+        "overallRank": 20,
         "games": [
           {
             "week": 1,
@@ -59429,12 +59468,13 @@
           },
           {
             "week": 16,
-            "points": 3.4,
+            "points": 11.5,
             "played": true,
             "stats": {
-              "rec": 3,
-              "rec_tgt": 3,
-              "rec_yd": 19
+              "rec": 5,
+              "rec_tgt": 5,
+              "rec_yd": 30,
+              "rec_td": 1
             }
           }
         ]
@@ -60268,7 +60308,7 @@
         "totalPoints": 147.8,
         "gamesPlayed": 13,
         "positionRank": 20,
-        "overallRank": 77,
+        "overallRank": 78,
         "games": [
           {
             "week": 1,
@@ -63708,8 +63748,8 @@
       "2026": {
         "totalPoints": 132,
         "gamesPlayed": 14,
-        "positionRank": 10,
-        "overallRank": 97,
+        "positionRank": 11,
+        "overallRank": 98,
         "games": [
           {
             "week": 1,
@@ -64933,7 +64973,7 @@
         "totalPoints": 142.5,
         "gamesPlayed": 14,
         "positionRank": 7,
-        "overallRank": 84,
+        "overallRank": 86,
         "games": [
           {
             "week": 1,
@@ -65387,7 +65427,7 @@
         "totalPoints": 148,
         "gamesPlayed": 15,
         "positionRank": 5,
-        "overallRank": 76,
+        "overallRank": 77,
         "games": [
           {
             "week": 1,
@@ -65563,7 +65603,7 @@
         "totalPoints": 32.3,
         "gamesPlayed": 3,
         "positionRank": 37,
-        "overallRank": 265,
+        "overallRank": 266,
         "games": [
           {
             "week": 8,
@@ -66790,7 +66830,7 @@
         "totalPoints": 93.4,
         "gamesPlayed": 14,
         "positionRank": 23,
-        "overallRank": 150,
+        "overallRank": 151,
         "games": [
           {
             "week": 1,
@@ -72522,8 +72562,8 @@
       "2026": {
         "totalPoints": 76.89999999999999,
         "gamesPlayed": 13,
-        "positionRank": 44,
-        "overallRank": 192,
+        "positionRank": 45,
+        "overallRank": 194,
         "games": [
           {
             "week": 1,
@@ -75657,7 +75697,7 @@
         "totalPoints": 141.9,
         "gamesPlayed": 13,
         "positionRank": 22,
-        "overallRank": 85,
+        "overallRank": 87,
         "games": [
           {
             "week": 1,
@@ -76961,7 +77001,7 @@
         "totalPoints": 186.3,
         "gamesPlayed": 15,
         "positionRank": 15,
-        "overallRank": 48,
+        "overallRank": 49,
         "games": [
           {
             "week": 1,
@@ -78661,7 +78701,7 @@
         "totalPoints": 93.3,
         "gamesPlayed": 9,
         "positionRank": 36,
-        "overallRank": 151,
+        "overallRank": 152,
         "games": [
           {
             "week": 1,
@@ -79617,7 +79657,7 @@
         "totalPoints": 227.86,
         "gamesPlayed": 15,
         "positionRank": 4,
-        "overallRank": 25,
+        "overallRank": 26,
         "games": [
           {
             "week": 1,
@@ -81497,10 +81537,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 79.00000000000001,
-        "gamesPlayed": 12,
-        "positionRank": 31,
-        "overallRank": 183,
+        "totalPoints": 83.60000000000001,
+        "gamesPlayed": 13,
+        "positionRank": 30,
+        "overallRank": 175,
         "games": [
           {
             "week": 1,
@@ -81643,9 +81683,13 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 4.6,
+            "played": true,
+            "stats": {
+              "rec": 2,
+              "rec_tgt": 2,
+              "rec_yd": 26
+            }
           }
         ]
       }
@@ -82481,8 +82525,8 @@
       "2026": {
         "totalPoints": 158.5,
         "gamesPlayed": 13,
-        "positionRank": 3,
-        "overallRank": 70,
+        "positionRank": 4,
+        "overallRank": 71,
         "games": [
           {
             "week": 2,
@@ -82821,7 +82865,7 @@
         "totalPoints": 141,
         "gamesPlayed": 14,
         "positionRank": 1,
-        "overallRank": 87,
+        "overallRank": 88,
         "games": [
           {
             "week": 1,
@@ -83043,10 +83087,10 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 99.5,
-        "gamesPlayed": 11,
+        "totalPoints": 102,
+        "gamesPlayed": 12,
         "positionRank": 3,
-        "overallRank": 141,
+        "overallRank": 137,
         "games": [
           {
             "week": 1,
@@ -83140,8 +83184,8 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
+            "points": 2.5,
+            "played": true,
             "stats": {}
           }
         ]
@@ -83524,10 +83568,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 74.3,
-        "gamesPlayed": 10,
-        "positionRank": 45,
-        "overallRank": 194,
+        "totalPoints": 79.89999999999999,
+        "gamesPlayed": 11,
+        "positionRank": 43,
+        "overallRank": 185,
         "games": [
           {
             "week": 1,
@@ -83673,9 +83717,15 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 5.6,
+            "played": true,
+            "stats": {
+              "rush_att": 7,
+              "rush_yd": 33,
+              "rec": 2,
+              "rec_tgt": 2,
+              "rec_yd": 13
+            }
           }
         ]
       }
@@ -84266,7 +84316,7 @@
         "totalPoints": 0,
         "gamesPlayed": 1,
         "positionRank": 47,
-        "overallRank": 350,
+        "overallRank": 351,
         "games": [
           {
             "week": 1,
@@ -84337,7 +84387,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 95,
-        "overallRank": 349,
+        "overallRank": 350,
         "games": [
           {
             "week": 1,
@@ -84940,7 +84990,7 @@
         "totalPoints": 354.1,
         "gamesPlayed": 13,
         "positionRank": 1,
-        "overallRank": 2,
+        "overallRank": 3,
         "games": [
           {
             "week": 1,
@@ -85578,7 +85628,7 @@
         "totalPoints": 155.19999999999996,
         "gamesPlayed": 14,
         "positionRank": 19,
-        "overallRank": 71,
+        "overallRank": 73,
         "games": [
           {
             "week": 1,
@@ -87708,10 +87758,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 75.88,
+        "totalPoints": 81.16,
         "gamesPlayed": 6,
-        "positionRank": 35,
-        "overallRank": 193,
+        "positionRank": 34,
+        "overallRank": 181,
         "games": [
           {
             "week": 1,
@@ -87840,16 +87890,18 @@
           },
           {
             "week": 16,
-            "points": 12.14,
+            "points": 17.42,
             "played": true,
             "stats": {
-              "pass_att": 15,
-              "pass_cmp": 11,
-              "pass_yd": 106,
-              "pass_int": 1,
-              "rush_att": 6,
-              "rush_yd": 39,
-              "rush_td": 1
+              "pass_att": 33,
+              "pass_cmp": 18,
+              "pass_yd": 203,
+              "pass_td": 1,
+              "pass_int": 4,
+              "rush_att": 10,
+              "rush_yd": 83,
+              "rush_td": 1,
+              "fum_lost": 1
             }
           }
         ]
@@ -88397,7 +88449,7 @@
         "totalPoints": 100.4,
         "gamesPlayed": 13,
         "positionRank": 21,
-        "overallRank": 138,
+        "overallRank": 141,
         "games": [
           {
             "week": 1,
@@ -89287,7 +89339,7 @@
         "totalPoints": 110.60000000000002,
         "gamesPlayed": 13,
         "positionRank": 18,
-        "overallRank": 126,
+        "overallRank": 127,
         "games": [
           {
             "week": 1,
@@ -90154,7 +90206,7 @@
         "totalPoints": 140.9,
         "gamesPlayed": 11,
         "positionRank": 23,
-        "overallRank": 88,
+        "overallRank": 89,
         "games": [
           {
             "week": 1,
@@ -91407,7 +91459,7 @@
         "totalPoints": 140.6,
         "gamesPlayed": 7,
         "positionRank": 24,
-        "overallRank": 89,
+        "overallRank": 90,
         "games": [
           {
             "week": 1,
@@ -92282,8 +92334,8 @@
       "2026": {
         "totalPoints": 99.5,
         "gamesPlayed": 15,
-        "positionRank": 40,
-        "overallRank": 140,
+        "positionRank": 41,
+        "overallRank": 143,
         "games": [
           {
             "week": 1,
@@ -95087,7 +95139,7 @@
         "totalPoints": 240.59999999999997,
         "gamesPlayed": 14,
         "positionRank": 5,
-        "overallRank": 20,
+        "overallRank": 21,
         "games": [
           {
             "week": 1,
@@ -96060,7 +96112,7 @@
         "totalPoints": 80,
         "gamesPlayed": 7,
         "positionRank": 42,
-        "overallRank": 181,
+        "overallRank": 183,
         "games": [
           {
             "week": 1,
@@ -96568,7 +96620,7 @@
         "totalPoints": 81.8,
         "gamesPlayed": 13,
         "positionRank": 54,
-        "overallRank": 177,
+        "overallRank": 178,
         "games": [
           {
             "week": 1,
@@ -97081,10 +97133,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 78.1,
-        "gamesPlayed": 10,
-        "positionRank": 58,
-        "overallRank": 189,
+        "totalPoints": 79.6,
+        "gamesPlayed": 11,
+        "positionRank": 57,
+        "overallRank": 186,
         "games": [
           {
             "week": 1,
@@ -97225,9 +97277,15 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 1.5,
+            "played": true,
+            "stats": {
+              "rush_att": 1,
+              "rush_yd": -2,
+              "rec": 2,
+              "rec_tgt": 3,
+              "rec_yd": 7
+            }
           }
         ]
       }
@@ -99466,7 +99524,7 @@
         "totalPoints": 129.8,
         "gamesPlayed": 14,
         "positionRank": 28,
-        "overallRank": 99,
+        "overallRank": 100,
         "games": [
           {
             "week": 1,
@@ -99981,7 +100039,7 @@
         "totalPoints": 102.39999999999999,
         "gamesPlayed": 15,
         "positionRank": 38,
-        "overallRank": 133,
+        "overallRank": 135,
         "games": [
           {
             "week": 1,
@@ -100343,7 +100401,7 @@
         "totalPoints": 83.50000000000001,
         "gamesPlayed": 13,
         "positionRank": 41,
-        "overallRank": 175,
+        "overallRank": 176,
         "games": [
           {
             "week": 1,
@@ -102091,8 +102149,8 @@
       "2026": {
         "totalPoints": 96.17999999999999,
         "gamesPlayed": 9,
-        "positionRank": 45,
-        "overallRank": 147,
+        "positionRank": 46,
+        "overallRank": 148,
         "games": [
           {
             "week": 1,
@@ -102848,8 +102906,8 @@
       "2026": {
         "totalPoints": 138.59999999999997,
         "gamesPlayed": 14,
-        "positionRank": 8,
-        "overallRank": 91,
+        "positionRank": 9,
+        "overallRank": 92,
         "games": [
           {
             "week": 1,
@@ -103594,8 +103652,8 @@
       "2026": {
         "totalPoints": 136.70000000000002,
         "gamesPlayed": 14,
-        "positionRank": 9,
-        "overallRank": 93,
+        "positionRank": 10,
+        "overallRank": 94,
         "games": [
           {
             "week": 1,
@@ -104220,7 +104278,7 @@
         "totalPoints": 144,
         "gamesPlayed": 15,
         "positionRank": 2,
-        "overallRank": 82,
+        "overallRank": 84,
         "games": [
           {
             "week": 1,
@@ -104458,7 +104516,7 @@
         "totalPoints": 80,
         "gamesPlayed": 9,
         "positionRank": 4,
-        "overallRank": 182,
+        "overallRank": 184,
         "games": [
           {
             "week": 1,
@@ -105472,7 +105530,7 @@
         "totalPoints": 93.5,
         "gamesPlayed": 9,
         "positionRank": 35,
-        "overallRank": 149,
+        "overallRank": 150,
         "games": [
           {
             "week": 3,
@@ -108109,7 +108167,7 @@
         "totalPoints": 238.82,
         "gamesPlayed": 15,
         "positionRank": 14,
-        "overallRank": 21,
+        "overallRank": 22,
         "games": [
           {
             "week": 1,
@@ -109843,10 +109901,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 201.96,
-        "gamesPlayed": 12,
+        "totalPoints": 208.04000000000002,
+        "gamesPlayed": 13,
         "positionRank": 17,
-        "overallRank": 36,
+        "overallRank": 35,
         "games": [
           {
             "week": 1,
@@ -110023,9 +110081,15 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 6.08,
+            "played": true,
+            "stats": {
+              "pass_att": 10,
+              "pass_cmp": 8,
+              "pass_yd": 137,
+              "rush_att": 1,
+              "rush_yd": 6
+            }
           }
         ]
       }
@@ -111555,8 +111619,8 @@
       "2026": {
         "totalPoints": 146.3,
         "gamesPlayed": 14,
-        "positionRank": 21,
-        "overallRank": 79,
+        "positionRank": 22,
+        "overallRank": 80,
         "games": [
           {
             "week": 1,
@@ -114582,7 +114646,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 92,
-        "overallRank": 344,
+        "overallRank": 345,
         "games": [
           {
             "week": 1,
@@ -116703,7 +116767,7 @@
         "totalPoints": 110.2,
         "gamesPlayed": 15,
         "positionRank": 19,
-        "overallRank": 127,
+        "overallRank": 128,
         "games": [
           {
             "week": 1,
@@ -117253,7 +117317,7 @@
         "totalPoints": 178.3,
         "gamesPlayed": 10,
         "positionRank": 5,
-        "overallRank": 51,
+        "overallRank": 52,
         "games": [
           {
             "week": 1,
@@ -117897,7 +117961,7 @@
         "totalPoints": 81.55999999999999,
         "gamesPlayed": 11,
         "positionRank": 55,
-        "overallRank": 178,
+        "overallRank": 179,
         "games": [
           {
             "week": 1,
@@ -120684,8 +120748,8 @@
       "2026": {
         "totalPoints": 78.4,
         "gamesPlayed": 10,
-        "positionRank": 57,
-        "overallRank": 188,
+        "positionRank": 58,
+        "overallRank": 191,
         "games": [
           {
             "week": 1,
@@ -123795,8 +123859,8 @@
       "2026": {
         "totalPoints": 98.6,
         "gamesPlayed": 11,
-        "positionRank": 41,
-        "overallRank": 142,
+        "positionRank": 42,
+        "overallRank": 144,
         "games": [
           {
             "week": 1,
@@ -124274,7 +124338,7 @@
         "totalPoints": 77.7,
         "gamesPlayed": 14,
         "positionRank": 59,
-        "overallRank": 190,
+        "overallRank": 192,
         "games": [
           {
             "week": 1,
@@ -124735,7 +124799,7 @@
         "totalPoints": 0,
         "gamesPlayed": 0,
         "positionRank": 121,
-        "overallRank": 343,
+        "overallRank": 344,
         "games": [
           {
             "week": 1,
@@ -127493,10 +127557,10 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 101.5,
-        "gamesPlayed": 14,
+        "totalPoints": 102,
+        "gamesPlayed": 15,
         "positionRank": 12,
-        "overallRank": 136,
+        "overallRank": 138,
         "games": [
           {
             "week": 1,
@@ -127590,8 +127654,8 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
+            "points": 0.5,
+            "played": true,
             "stats": {}
           }
         ]
@@ -127992,8 +128056,8 @@
       "2026": {
         "totalPoints": 96.5,
         "gamesPlayed": 14,
-        "positionRank": 44,
-        "overallRank": 146,
+        "positionRank": 45,
+        "overallRank": 147,
         "games": [
           {
             "week": 1,
@@ -129349,10 +129413,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 0,
+        "totalPoints": 0.48,
         "gamesPlayed": 1,
-        "positionRank": 52,
-        "overallRank": 352,
+        "positionRank": 51,
+        "overallRank": 339,
         "games": [
           {
             "week": 1,
@@ -129446,9 +129510,13 @@
           },
           {
             "week": 16,
-            "points": 0,
+            "points": 0.48,
             "played": true,
-            "stats": {}
+            "stats": {
+              "pass_att": 2,
+              "pass_cmp": 1,
+              "pass_yd": 12
+            }
           }
         ]
       }
@@ -130066,8 +130134,8 @@
       "2026": {
         "totalPoints": 105.10000000000001,
         "gamesPlayed": 14,
-        "positionRank": 30,
-        "overallRank": 130,
+        "positionRank": 31,
+        "overallRank": 131,
         "games": [
           {
             "week": 1,
@@ -132421,8 +132489,8 @@
       "2026": {
         "totalPoints": 102,
         "gamesPlayed": 10,
-        "positionRank": 32,
-        "overallRank": 134,
+        "positionRank": 34,
+        "overallRank": 136,
         "games": [
           {
             "week": 1,
@@ -133129,7 +133197,7 @@
         "totalPoints": 136.3,
         "gamesPlayed": 11,
         "positionRank": 26,
-        "overallRank": 94,
+        "overallRank": 95,
         "games": [
           {
             "week": 1,
@@ -135595,8 +135663,8 @@
       "2026": {
         "totalPoints": 83.1,
         "gamesPlayed": 14,
-        "positionRank": 30,
-        "overallRank": 176,
+        "positionRank": 31,
+        "overallRank": 177,
         "games": [
           {
             "week": 1,
@@ -136676,7 +136744,7 @@
         "totalPoints": 132.3,
         "gamesPlayed": 14,
         "positionRank": 24,
-        "overallRank": 96,
+        "overallRank": 97,
         "games": [
           {
             "week": 1,
@@ -137763,8 +137831,8 @@
       "2026": {
         "totalPoints": 0,
         "gamesPlayed": 0,
-        "positionRank": 51,
-        "overallRank": 351,
+        "positionRank": 52,
+        "overallRank": 352,
         "games": [
           {
             "week": 1,
@@ -138386,8 +138454,8 @@
       "2026": {
         "totalPoints": 100.89999999999999,
         "gamesPlayed": 12,
-        "positionRank": 39,
-        "overallRank": 137,
+        "positionRank": 40,
+        "overallRank": 140,
         "games": [
           {
             "week": 1,
@@ -138856,7 +138924,7 @@
         "totalPoints": 99.90000000000002,
         "gamesPlayed": 12,
         "positionRank": 22,
-        "overallRank": 139,
+        "overallRank": 142,
         "games": [
           {
             "week": 1,
@@ -139211,10 +139279,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 129.40000000000003,
+        "totalPoints": 144.20000000000002,
         "gamesPlayed": 13,
-        "positionRank": 12,
-        "overallRank": 101,
+        "positionRank": 8,
+        "overallRank": 83,
         "games": [
           {
             "week": 1,
@@ -139368,12 +139436,13 @@
           },
           {
             "week": 16,
-            "points": 7.5,
+            "points": 22.3,
             "played": true,
             "stats": {
-              "rec": 4,
-              "rec_tgt": 4,
-              "rec_yd": 35
+              "rec": 7,
+              "rec_tgt": 10,
+              "rec_yd": 83,
+              "rec_td": 1
             }
           }
         ]
@@ -142624,10 +142693,10 @@
         ]
       },
       "2026": {
-        "totalPoints": 98.50000000000001,
-        "gamesPlayed": 10,
-        "positionRank": 34,
-        "overallRank": 143,
+        "totalPoints": 103.10000000000001,
+        "gamesPlayed": 11,
+        "positionRank": 33,
+        "overallRank": 133,
         "games": [
           {
             "week": 1,
@@ -142781,9 +142850,12 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 4.6,
+            "played": true,
+            "stats": {
+              "rush_att": 7,
+              "rush_yd": 46
+            }
           }
         ]
       }
@@ -144345,7 +144417,7 @@
         "totalPoints": 0,
         "gamesPlayed": 3,
         "positionRank": 94,
-        "overallRank": 348,
+        "overallRank": 349,
         "games": [
           {
             "week": 3,
@@ -145350,7 +145422,7 @@
         "totalPoints": 79,
         "gamesPlayed": 13,
         "positionRank": 3,
-        "overallRank": 184,
+        "overallRank": 187,
         "games": [
           {
             "week": 1,
@@ -145469,7 +145541,7 @@
         "totalPoints": 146.5,
         "gamesPlayed": 12,
         "positionRank": 6,
-        "overallRank": 78,
+        "overallRank": 79,
         "games": [
           {
             "week": 1,
@@ -146446,10 +146518,10 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 32.3,
+        "totalPoints": 33,
         "gamesPlayed": 11,
         "positionRank": 96,
-        "overallRank": 266,
+        "overallRank": 265,
         "games": [
           {
             "week": 5,
@@ -146553,11 +146625,14 @@
           },
           {
             "week": 16,
-            "points": 0.3,
+            "points": 1,
             "played": true,
             "stats": {
               "rush_att": 1,
-              "rush_yd": 3
+              "rush_yd": 3,
+              "rec": 1,
+              "rec_tgt": 1,
+              "rec_yd": 2
             }
           }
         ]
@@ -147084,7 +147159,7 @@
         "totalPoints": 77.59999999999998,
         "gamesPlayed": 14,
         "positionRank": 60,
-        "overallRank": 191,
+        "overallRank": 193,
         "games": [
           {
             "week": 1,
@@ -147658,7 +147733,7 @@
         "totalPoints": 144.7,
         "gamesPlayed": 12,
         "positionRank": 21,
-        "overallRank": 80,
+        "overallRank": 81,
         "games": [
           {
             "week": 1,
@@ -148874,8 +148949,8 @@
       "2026": {
         "totalPoints": 97.7,
         "gamesPlayed": 15,
-        "positionRank": 42,
-        "overallRank": 144,
+        "positionRank": 43,
+        "overallRank": 145,
         "games": [
           {
             "week": 1,
@@ -149057,8 +149132,8 @@
       "2026": {
         "totalPoints": 95.1,
         "gamesPlayed": 11,
-        "positionRank": 46,
-        "overallRank": 148,
+        "positionRank": 47,
+        "overallRank": 149,
         "games": [
           {
             "week": 1,
@@ -149498,10 +149573,10 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 93.1,
-        "gamesPlayed": 12,
-        "positionRank": 47,
-        "overallRank": 152,
+        "totalPoints": 101.5,
+        "gamesPlayed": 13,
+        "positionRank": 39,
+        "overallRank": 139,
         "games": [
           {
             "week": 1,
@@ -149647,9 +149722,13 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
+            "points": 8.4,
+            "played": true,
+            "stats": {
+              "rec": 3,
+              "rec_tgt": 3,
+              "rec_yd": 69
+            }
           }
         ]
       }
@@ -150747,7 +150826,7 @@
         "totalPoints": 133.60000000000002,
         "gamesPlayed": 14,
         "positionRank": 23,
-        "overallRank": 95,
+        "overallRank": 96,
         "games": [
           {
             "week": 1,
@@ -151124,8 +151203,8 @@
       "2026": {
         "totalPoints": 97.5,
         "gamesPlayed": 13,
-        "positionRank": 43,
-        "overallRank": 145,
+        "positionRank": 44,
+        "overallRank": 146,
         "games": [
           {
             "week": 1,
@@ -151690,7 +151769,7 @@
         "totalPoints": 109.5,
         "gamesPlayed": 8,
         "positionRank": 11,
-        "overallRank": 128,
+        "overallRank": 129,
         "games": [
           {
             "week": 6,
@@ -151776,10 +151855,10 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 154.5,
-        "gamesPlayed": 14,
-        "positionRank": 4,
-        "overallRank": 72,
+        "totalPoints": 159,
+        "gamesPlayed": 15,
+        "positionRank": 3,
+        "overallRank": 70,
         "games": [
           {
             "week": 1,
@@ -151873,8 +151952,8 @@
           },
           {
             "week": 16,
-            "points": 0,
-            "played": false,
+            "points": 4.5,
+            "played": true,
             "stats": {}
           }
         ]
@@ -152017,7 +152096,7 @@
         "totalPoints": 1.8,
         "gamesPlayed": 2,
         "positionRank": 117,
-        "overallRank": 334,
+        "overallRank": 335,
         "games": [
           {
             "week": 1,
@@ -152140,7 +152219,7 @@
         "totalPoints": 81.5,
         "gamesPlayed": 11,
         "positionRank": 14,
-        "overallRank": 179,
+        "overallRank": 180,
         "games": [
           {
             "week": 1,
@@ -152989,8 +153068,8 @@
       "2026": {
         "totalPoints": 78.6,
         "gamesPlayed": 14,
-        "positionRank": 43,
-        "overallRank": 186,
+        "positionRank": 44,
+        "overallRank": 189,
         "games": [
           {
             "week": 1,
@@ -153585,7 +153664,7 @@
     },
     "seasons": {
       "2026": {
-        "totalPoints": 59.9,
+        "totalPoints": 61.3,
         "gamesPlayed": 13,
         "positionRank": 51,
         "overallRank": 219,
@@ -153735,11 +153814,11 @@
           },
           {
             "week": 16,
-            "points": 2.2,
+            "points": 3.6,
             "played": true,
             "stats": {
-              "rush_att": 2,
-              "rush_yd": 7,
+              "rush_att": 5,
+              "rush_yd": 21,
               "rec": 1,
               "rec_tgt": 1,
               "rec_yd": 10
