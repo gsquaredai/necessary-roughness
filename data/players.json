@@ -9221,59 +9221,6 @@
       }
     }
   },
-  "2617": {
-    "playerId": "2617",
-    "name": "Alex Singleton",
-    "position": "LB",
-    "nflTeam": "DEN",
-    "birthDate": "1993-12-07",
-    "currentTeam": {
-      "teamName": "GrayPornography",
-      "avatar": "https://sleepercdn.com/uploads/a5aef38b28f0ac7c55ae03dc8853ed94.jpg",
-      "ownerId": "990079789383897088",
-      "rosterId": 2
-    },
-    "seasons": {
-      "2026": {
-        "totalPoints": 31,
-        "gamesPlayed": 3,
-        "positionRank": 20,
-        "overallRank": 273,
-        "games": [
-          {
-            "week": 13,
-            "points": 11.5,
-            "played": true,
-            "stats": {}
-          },
-          {
-            "week": 14,
-            "points": 13,
-            "played": true,
-            "stats": {}
-          },
-          {
-            "week": 15,
-            "points": 6.5,
-            "played": true,
-            "stats": {}
-          },
-          {
-            "week": 16,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          },
-          {
-            "week": 17,
-            "points": 0,
-            "played": false,
-            "stats": {}
-          }
-        ]
-      }
-    }
-  },
   "2749": {
     "playerId": "2749",
     "name": "Raheem Mostert",
@@ -43081,6 +43028,65 @@
           },
           {
             "week": 16,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          }
+        ]
+      }
+    }
+  },
+  "6217": {
+    "playerId": "6217",
+    "name": "Blake Cashman",
+    "position": "LB",
+    "nflTeam": "MIN",
+    "birthDate": "1996-05-10",
+    "currentTeam": {
+      "teamName": "GrayPornography",
+      "avatar": "https://sleepercdn.com/uploads/a5aef38b28f0ac7c55ae03dc8853ed94.jpg",
+      "ownerId": "990079789383897088",
+      "rosterId": 2
+    },
+    "seasons": {
+      "2026": {
+        "totalPoints": 31,
+        "gamesPlayed": 3,
+        "positionRank": 20,
+        "overallRank": 273,
+        "games": [
+          {
+            "week": 8,
+            "points": 10.5,
+            "played": true,
+            "stats": {}
+          },
+          {
+            "week": 9,
+            "points": 14,
+            "played": true,
+            "stats": {}
+          },
+          {
+            "week": 10,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 11,
+            "points": 6.5,
+            "played": true,
+            "stats": {}
+          },
+          {
+            "week": 12,
             "points": 0,
             "played": false,
             "stats": {}
@@ -101330,12 +101336,7 @@
     "position": "RB",
     "nflTeam": "JAX",
     "birthDate": "1999-09-26",
-    "currentTeam": {
-      "teamName": "بسم الله، السلام عليكم",
-      "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
-      "ownerId": "1004418514142253056",
-      "rosterId": 10
-    },
+    "currentTeam": null,
     "seasons": {
       "2024": {
         "totalPoints": 10,
@@ -101678,12 +101679,6 @@
               "rush_yd": 3,
               "rec_tgt": 1
             }
-          },
-          {
-            "week": 17,
-            "points": 0,
-            "played": false,
-            "stats": {}
           }
         ]
       }
@@ -145283,7 +145278,12 @@
     "position": "WR",
     "nflTeam": "HOU",
     "birthDate": "2002-09-04",
-    "currentTeam": null,
+    "currentTeam": {
+      "teamName": "بسم الله، السلام عليكم",
+      "avatar": "https://sleepercdn.com/uploads/c8630f7b98fc1798bc3991193376b19d.jpg",
+      "ownerId": "1004418514142253056",
+      "rosterId": 10
+    },
     "seasons": {
       "2025": {
         "totalPoints": 53.6,
@@ -145562,6 +145562,12 @@
           },
           {
             "week": 11,
+            "points": 0,
+            "played": false,
+            "stats": {}
+          },
+          {
+            "week": 17,
             "points": 0,
             "played": false,
             "stats": {}
